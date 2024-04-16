@@ -1,4 +1,4 @@
-<h2>Project Log: Is-Resilient-App Software Development</h2>
+<h2>Project Log: blockchain-based voting system</h2>
 
 <table border="1" style="border-collapse: collapse; width: 100%;">
     <thead>
