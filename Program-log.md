@@ -54,11 +54,11 @@
         </tr>
         <tr>
             <td style="text-align: center; padding: 8px;">18/05/2024</td>
-            <td style="padding: 8px;">Building the blockchain-based voting system using Solidity for the backend and React Vite with TypeScript for the frontend, integrating MetaMask using metamask-react and ethers library (version 6).</td>
+            <td style="padding: 8px;">Start working on the frontEnd repo. We invested a lot of time just learning about the adjustments we have to make if we want this project will be in high level.</td>
         </tr>
         <tr>
             <td style="text-align: center; padding: 8px;">18/05/2024</td>
-            <td style="padding: 8px;">Creating VotingProcess component to list voting options, handle user selections, and submit votes to the blockchain.</td>
+            <td style="padding: 8px;">Creating a VotingProcess component to list voting options, handle user selections, and submit votes to the blockchain.</td>
         </tr>
         <tr>
             <td style="text-align: center; padding: 8px;">31/05/2024</td>
